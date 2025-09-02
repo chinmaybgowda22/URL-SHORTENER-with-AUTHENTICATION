@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+</head>
+<body>
+    <h1>hellosssssssssssss</h1>
+    <% if (locals.id) { %>
+     <p>URL Generate: http://localhost:8001/url/<%= id %></p>
+    <% } %>
+    <div>
+        <form method="POST" action="/url">
+            <label>enter your original URL</label>
+            <input type="text" name="url" placeholder="https:/example.com">
+            <button type="submit">Generate</button>
+        </form>
+    </div>
+</body>
+</html>
+
+//localhost:8001/test
